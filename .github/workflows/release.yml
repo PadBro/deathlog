@@ -12,7 +12,7 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: 'adopt'
-          java-version: 21
+          java-version: 25
       - uses: FabricMC/fabric-action-scripts@v2
         id: changelog
         with:

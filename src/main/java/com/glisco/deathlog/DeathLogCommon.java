@@ -21,7 +21,6 @@ public class DeathLogCommon implements ModInitializer {
 //        }
 
         usePermissions = FabricLoader.getInstance().isModLoaded("fabric-permissions-api-v0");
-
     }
 
     public static boolean usePermissions() {
